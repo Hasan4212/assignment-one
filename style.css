@@ -162,7 +162,7 @@ header p {
 }
 
 .price-card-container div{
-padding:10px 60px;
+padding:50px 60px;
 text-align: left;
 }
 
@@ -196,16 +196,17 @@ section div {
     text-align: center;
 }
 .price-card-container div{
-background: #ffffff;
-border: 1px solid rgb(238, 234, 234);
+background: #fffcfc;
+border: 1px solid rgb(218, 217, 217);
 border-radius: 10px;
 }
 
 .price-card-container div button{
+    margin-top: 30px;
      width: 100%;
     padding: 12px;
     background: #ffffff;
-    color: rgb(52, 49, 233);
+    color:#2563EB;
     border: 1px solid blue;
     border-radius: 8px;
     font-size: 16px;
@@ -215,6 +216,115 @@ border-radius: 10px;
 }
 
 .price-card-container div button:hover {
-    background: #241096;
+    background: #2563EB;
     color: #ffffff;
 }
+
+#exceptional{
+    background-color: #010b2b;
+    color: white;
+}
+#exceptional-btn{
+      width: 100%;
+    padding: 12px 18px;
+    background:#2563EB;
+    color: rgb(255, 255, 255);
+   
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#exceptional-btn:hover{
+ color: #241096;
+    background: #ffffff;
+}
+
+/* challenge start */
+
+.journey-section{
+    max-width:1200px;
+    margin:100px auto;
+    padding:0 20px;
+}
+
+.journey-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.journey-title h2{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.journey-title p{
+    color:#666;
+    max-width:650px;
+    margin:auto;
+    line-height:1.7;
+}
+
+.journey-container{
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.journey-card{
+    flex:1;
+    background:#fff;
+    border:1px solid #e6e6e6;
+    border-radius:18px;
+    padding:35px;
+    text-align:center;
+    transition:.35s;
+}
+
+.journey-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.icon{
+    font-size:70px;
+    margin-bottom:25px;
+}
+
+.journey-card h3{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.journey-card p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.journey-card span{
+    display:block;
+    font-weight:700;
+    color:#2554ff;
+    margin-bottom:30px;
+}
+
+.journey-card button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#2554ff;
+    color:#fff;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.journey-card button:hover{
+    background:#1537c9;
+}
+
+/* challenge end */
