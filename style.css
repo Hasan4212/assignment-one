@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+}
+
+/* common uses start  */
+
+.comon-btn{
+background-color: #1D4ED8 ;
+border-radius: 8px;
+transition: 0.3s;
+padding: 12px 25px;
+font-weight: bolder;
+border: none;
+color: white;
+}
+.comon-btn:hover{
+transform: scale(1.1);
+    cursor: pointer;
+}
+
+
+
+/* common uses start end  */
+
+
+
+/* navigation start */
+.navigation{
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.navigation ul{
+display: flex;
+align-items: center;
+gap: 15px;
+list-style: none;
+}
+
+.navigation ul li {
+    text-decoration: none;
+ color: #575757;
+ transition: 0.3s;
+}
+
+.navigation ul li:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+    
+}
+
+
+/* navigation end */
+
+/* header start */
+
+header{
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)), url('./images/banner.jpg');
+    height: 120vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    color: white;
+    text-align: center;
+}
+
+/* header end */
