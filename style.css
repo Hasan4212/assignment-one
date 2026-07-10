@@ -61,13 +61,41 @@ header{
     background-image: linear-gradient(
         rgba(0, 0, 0, 0.5),
         rgba(0, 0, 0, 0.5)), url('./images/banner.jpg');
-    height: 120vh;
+    height: 90vh;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    display: flex;
+    display: grid;
     color: white;
     text-align: center;
+  padding-top: 150px;
+  gap: 250px;
 }
 
+
+header h1 {
+    font-size: 60px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+
+header p {
+    font-size: 15px;
+    color:white;
+    
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+
+
 /* header end */
+
+/* family card start */
+
+
+
+/* family card end */
