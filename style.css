@@ -43,6 +43,7 @@ list-style: none;
 .navigation ul li {
     text-decoration: none;
  color: #575757;
+ font-size: 18px;
  transition: 0.3s;
 }
 
@@ -72,6 +73,9 @@ header{
   gap: 200px;
 }
 
+header button{
+    margin-top: 270px ;
+}
 
 
 
@@ -111,6 +115,7 @@ header p {
 .card-parent h2{
     text-align: center;
     margin-bottom: 40px;
+    font-size: 40px;
 }
 
 .card-container{
@@ -120,10 +125,11 @@ header p {
 }
 
 .card-container div{
-    background: #fff;
+    background: #ffffff;
     padding: 20px;
     border-radius: 12px;
     text-align: center;
+    border: 1px solid rgb(238, 234, 234);
 }
 
 .card-container img{
@@ -133,10 +139,12 @@ header p {
 
 .card-container h3{
     margin: 10px 0;
+    text-align: left;
 }
 
 .card-container p{
     margin: 8px 0;
+    text-align: left;
 }
 .card-container .pfirst{
     color: #2563EB;
@@ -144,9 +152,69 @@ header p {
 }
 
 
-/* family card end */
-/* <!-- price section start -->
+/* family card end */ 
+
+/* price selection start */
+
+.price-card-parent{
+    padding: 10px 0 ;
+ 
+}
+
+.price-card-container div{
+padding:10px 60px;
+text-align: left;
+}
+
+.price-card-parent,h2{
+    font-size: 35px ;
+    font-weight: bold;
+}
+.price-card-container,ul{
+margin-top: 20px;
+text-align: left;
+
+}
+
+.price-card-container,ul,li{
+margin-bottom: 5px;
+text-align: left;
+padding-left: 18px;
+}
 
 
+.price-card-container{
+    
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+    
+    
+}
 
-<!-- price section end --> */
+section div {
+    text-align: center;
+}
+.price-card-container div{
+background: #ffffff;
+border: 1px solid rgb(238, 234, 234);
+border-radius: 10px;
+}
+
+.price-card-container div button{
+     width: 100%;
+    padding: 12px;
+    background: #ffffff;
+    color: rgb(52, 49, 233);
+    border: 1px solid blue;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.price-card-container div button:hover {
+    background: #241096;
+    color: #ffffff;
+}
