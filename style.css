@@ -1,5 +1,6 @@
 *{
     margin: 0;
+     font-family: 'Inter', sans-serif;
 }
 
 /* common uses start  */
@@ -25,6 +26,12 @@ transform: scale(1.1);
 
 
 /* navigation start */
+
+.font{
+    font-family: "Arimo", sans-serif;
+}
+
+
 .navigation{
     background-color: white;
     display: flex;
@@ -359,16 +366,17 @@ margin: 0 150px;
  width: 30px;
     height: 40px;
     object-fit: cover;
+    border-radius: 10px 10px;
 }
 
 .media{
     display: flex;
-    gap: 20px;
+    gap: 30px;
     align-items: center;
     transition: 0.5s;
 }
 .media :hover{
-transform: scale(1.2);
+transform: scale(1.1);
 }
 
 .disclaimer{
@@ -379,3 +387,6 @@ transform: scale(1.2);
     font-size: 12px;
 }
 
+/* footer end */
+
+/* alhamdulillah end */
